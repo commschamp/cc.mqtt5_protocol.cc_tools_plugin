@@ -14,7 +14,7 @@ option (OPT_INSTALL_DEFAULT_CONFIG "Install default plugin configuration" ON)
 ######################################################################
 
 if ("${OPT_QT_MAJOR_VERSION}" STREQUAL "")
-    set(OPT_QT_MAJOR_VERSION 5)
+    set(OPT_QT_MAJOR_VERSION 6)
 endif()
 
 if ("${CMAKE_CXX_STANDARD}" STREQUAL "")
